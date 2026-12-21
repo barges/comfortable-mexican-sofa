@@ -9,7 +9,7 @@ PATH
       kramdown (>= 1.0.0)
       marcel (>= 1.0.0)
       mini_magick (>= 4.8.0)
-      rails (~> 7.2.0)
+      rails (>= 7.2, < 8.2)
       rails-i18n (>= 5.0.0)
 
 GEM
