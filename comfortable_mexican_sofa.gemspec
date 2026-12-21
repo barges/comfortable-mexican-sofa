@@ -26,6 +26,6 @@ Gem::Specification.new do |s|
   s.add_dependency "kramdown",              ">= 1.0.0"
   s.add_dependency "marcel",                ">= 1.0.0"
   s.add_dependency "mini_magick",           ">= 4.8.0"
-  s.add_dependency "rails",                 "~> 7.2.0"
+  s.add_dependency "rails",                 ">= 7.2", "< 8.2"
   s.add_dependency "rails-i18n",            ">= 5.0.0"
 end
